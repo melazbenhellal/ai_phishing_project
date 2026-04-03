@@ -1,0 +1,16 @@
+Email,Risk,Reason,Confidence
+Team Meeting Reminder,Safe,Routine internal meeting reminder with no suspicious links or requests,99.0
+Project Update,Safe,"Normal project-related message with an attachment, no clear red flags",92.0
+Lunch Invitation,Safe,"Informal internal social invitation, no suspicious indicators",99.0
+IT Maintenance Notification,Safe,"Standard maintenance notice, no action required",98.0
+Invoice for Last Month,Safe,"Typical invoice notice, but attachment means minor caution",88.0
+Account Verification Needed,Phishing,Urgent account verification request with vague warning about unusual activity,96.0
+Unusual Login Attempt,Suspicious,"Security-themed alert, but no direct malicious link; could be legitimate or spoofed",74.0
+Password Expiration Notice,Suspicious,"Common IT notice, but could be used to prompt unsafe action if spoofed",72.0
+Urgent,Reset Your Password,Phishing,100.0
+Congratulations! You Won a Prize,Phishing,Unsolicited prize claim with reward bait and deceptive link,99.0
+PayPal Security Alert,Phishing,Spoofed brand impersonation with a fake login URL to steal credentials,99.0
+DHL Delivery Issue,Phishing,Delivery bait with a deceptive link requesting shipping details,98.0
+Bank Alert,Phishing,Financial urgency plus fake verification link designed to harvest credentials,99.0
+Microsoft Account Warning,Phishing,Brand impersonation and pressure to verify immediately via suspicious URL,99.0
+HR Announcement,Safe,Routine internal announcement with an attachment and no obvious threat indicators,93.0

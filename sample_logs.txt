@@ -1,0 +1,44 @@
+Subject: Team Meeting Reminder
+Hi team, just a reminder that we have a meeting tomorrow at 10 AM in the main conference room.
+
+Subject: Project Update
+Please find attached the latest update on the project. Let me know if you have any questions.
+
+Subject: Lunch Invitation
+Hey, we’re going out for lunch at 12:30. Let me know if you want to join!
+
+Subject: IT Maintenance Notification
+The system will undergo maintenance this weekend from 2 AM to 5 AM. No action is required.
+
+Subject: Invoice for Last Month
+Hello, please find attached the invoice for last month’s services. Let me know if everything looks correct.
+
+Subject: Account Verification Needed
+We noticed unusual activity on your account. Please verify your information to avoid interruption.
+
+Subject: Unusual Login Attempt
+A login attempt was detected from a new device. If this was not you, please review your account settings.
+
+Subject: Password Expiration Notice
+Your password will expire in 2 days. Please update it to maintain access to your account.
+
+Subject: Urgent - Reset Your Password
+Your account has been compromised. Click here immediately to reset your password: http://secure-reset-now.com
+
+Subject: Congratulations! You Won a Prize
+You have been selected as a winner! Claim your $1000 reward now: http://free-money-offer.com
+
+Subject: PayPal Security Alert
+Your PayPal account has been limited. Please log in to restore access: http://paypal-secure-login.com
+
+Subject: DHL Delivery Issue
+Your package could not be delivered. Please update your shipping details here: http://dhl-update-info.com
+
+Subject: Bank Alert
+We detected suspicious activity on your bank account. Confirm your identity here: http://bank-verification-alert.com
+
+Subject: Microsoft Account Warning
+Your account will be suspended unless you verify your information immediately: http://microsoft-secure-check.com
+
+Subject: HR Announcement
+We are pleased to announce new company policies. Please review the attached document.
